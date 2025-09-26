@@ -1,0 +1,75 @@
+@charset "utf-8";
+
+body {position: relative;}
+
+
+.inner {
+   padding: 1.5% 5%;height: 100px;
+   color: #fff;background: #000;opacity: .4;
+   display: flex;justify-content: space-between;
+   position: absolute;top: 0;left: 0;right: 0;
+   z-index: 100;
+}
+.inner .logo {
+   display: flex;align-items: flex-end;
+}
+.logo h1 {
+   font-size: 35px;font-style: italic;
+}
+.inner button {   
+   font-size: 24px;
+}
+.logo img {
+   width: 60px;height: 60px;
+}
+
+nav {
+   display: flex;gap: 100px;z-index: 100;
+   padding: 30px 10px 50px 10px;
+   position: absolute;left: 50%;
+   transform: translate(-50%);
+   font-size: 20px;font-weight: 500;color: #ffffff;
+   text-align: center;opacity: 0.8;
+}
+
+
+/* Product Page */
+.main-swiper {height: 100vh;overflow: hidden;position: relative;}
+.swiper-slide img {
+   width: 100%;height: 100%;object-fit: cover;
+}
+
+
+
+
+.swiper-pagination {
+   width: 150px !important;/* 강제로 너비 지정 */
+   height: 30px;
+   /* min-width: 0; */
+   position: absolute;
+   bottom: 3% !important;
+   left: 51% !important;
+   transform: translateX(-51%);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background-color: #000;opacity: 0.4;
+   border-radius: 50px;
+}
+.swiper-pagination span {
+   text-align: center;width: 10px;height: 10px;
+	background: #888;opacity: 1;
+	border-radius: 50%;
+}
+.swiper-pagination .swiper-pagination-bullet-active {background: #fff;}
+
+.swiper-prev {
+   position: absolute;bottom: 2.55%;right: 45%;
+   transform: translate(-2.55% -45%);
+   z-index: 100;color: #fff;font-size: 30px;
+}
+.swiper-next {
+   position: absolute;bottom: 2.6%;left: 46.5%;
+   transform: translate(-2.6% -46.5%);
+   z-index: 100;color: #fff;font-size: 30px;
+}

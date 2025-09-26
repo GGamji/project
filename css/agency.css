@@ -1,0 +1,18 @@
+@charset "utf-8";
+
+.inner {opacity: .8;}
+.player {
+   background: #6c6e46;
+   display: flex;
+   align-items: center;
+   gap: 300px;
+}
+.player img {
+   width: 950px;
+   height: 1024px;
+}
+.player a {
+   font-size: 50px;
+   font-weight: bold;
+   color: #fff;
+}

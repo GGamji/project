@@ -1,0 +1,59 @@
+*, *::before, *::after {
+   box-sizing: border-box;
+ }
+ * {
+   margin: 0;padding: 0;
+   line-height: 1;
+   font: inherit;color: inherit;
+ }
+ body {
+   -webkit-font-smoothing: antialiased;
+ }
+ a {
+   text-decoration: none;
+ }
+ img, picture, video, canvas, svg {
+   display: block;
+   max-width: 100%;
+ }
+ input, button, textarea, select {
+   outline: none;border: none;
+ }
+ button {
+   background: none;
+ }
+ p, h1, h2, h3, h4, h5, h6 {
+   overflow-wrap: break-word;
+ }
+ ol, ul, li {
+   list-style: none;
+ }
+ table {
+   border-collapse: collapse;
+ }
+
+
+
+
+
+
+ button {cursor: pointer;}
+ /* Header */
+.inner {
+  padding: 1.5% 5%;height: 100px;
+  color: #fff;background: #000;opacity: .5;
+  display: flex;justify-content: space-between;
+  position: absolute;top: 0;left: 0;right: 0;
+}
+.inner .logo {
+  display: flex;align-items: flex-end;
+}
+.logo h1 {
+  font-size: 35px;font-style: italic;
+}
+.inner button {
+  font-size: 24px;
+}
+.logo img {
+  width: 60px;height: 60px;
+}
